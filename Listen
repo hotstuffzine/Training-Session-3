@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Training Session #3</title>
+  <style>
+    body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; margin: 2rem; color: #111; background:#fff; }
+    .container { max-width: 720px; margin: 0 auto; }
+    header h1 { font-size: 1.6rem; margin-bottom: 0.25rem; }
+    .description { margin: 0.5rem 0 1.5rem; color:#333; }
+    .media { margin-top: 1rem; }
+    img { max-width: 100%; height: auto; display:block; border: 1px solid #ddd; padding: 6px; background:#fafafa; }
+    audio { width:100%; margin-top: 0.75rem; }
+    .note { margin-top: 1rem; font-size: 0.9rem; color:#666; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Training Session #3</h1>
+    </header>
+
+    <p class="description">
+      Recording session in a studio. (Content that might be explicit has been removed from this description.)
+    </p>
+
+    <div class="media">
+      <!-- Replace assets/photo.jpg with your image file from your desktop -->
+      <img src="assets/photo.jpg" alt="Training Session #3 photo (replace with actual image)" />
+
+      <!-- Replace assets/sample.mp3 with your MP3 file from your desktop -->
+      <audio controls>
+        <source src="assets/sample.mp3" type="audio/mpeg">
+        Your browser does not support the audio element. Please replace assets/sample.mp3 with a valid MP3 file.
+      </audio>
+    </div>
+
+    <p class="note">
+      Note: To use your own photo and audio, put the image file at assets/photo.jpg and the audio file at assets/sample.mp3 (see README.md for exact steps).
+    </p>
+  </div>
+</body>
+</html>
